@@ -22,6 +22,17 @@
      }
     ]
    }
+  ],
+  "UserPromptSubmit": [
+   {
+    "hooks": [
+     {
+      "type": "command",
+      "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/comprobar_equipo.py\" --mensaje || python \"$CLAUDE_PROJECT_DIR/.claude/comprobar_equipo.py\" --mensaje || py \"$CLAUDE_PROJECT_DIR/.claude/comprobar_equipo.py\" --mensaje",
+      "timeout": 60
+     }
+    ]
+   }
   ]
  }
 }
