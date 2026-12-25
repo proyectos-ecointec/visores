@@ -1,0 +1,27 @@
+{
+ "hooks": {
+  "SessionStart": [
+   {
+    "matcher": "startup|resume",
+    "hooks": [
+     {
+      "type": "command",
+      "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/comprobar_equipo.py\" || python \"$CLAUDE_PROJECT_DIR/.claude/comprobar_equipo.py\" || py \"$CLAUDE_PROJECT_DIR/.claude/comprobar_equipo.py\"",
+      "timeout": 120
+     }
+    ]
+   }
+  ],
+  "Stop": [
+   {
+    "hooks": [
+     {
+      "type": "command",
+      "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/comprobar_equipo.py\" --parar || python \"$CLAUDE_PROJECT_DIR/.claude/comprobar_equipo.py\" --parar || py \"$CLAUDE_PROJECT_DIR/.claude/comprobar_equipo.py\" --parar",
+      "timeout": 90
+     }
+    ]
+   }
+  ]
+ }
+}
